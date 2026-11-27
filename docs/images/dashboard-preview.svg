@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" width="100%" height="100%" style="background:#f8fafc;border-radius:12px;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <!-- Styles -->
+  <defs>
+    <linearGradient id="db-header-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-3%" y="-3%" width="106%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Top Navbar -->
+  <rect width="940" height="52" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="24" y="12" width="28" height="28" rx="6" fill="#4f46e5"/>
+  <text x="38" y="31" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="900">+</text>
+  <text x="60" y="28" fill="#0f172a" font-size="15" font-weight="900" letter-spacing="-0.5">OpsMedic</text>
+  <text x="60" y="38" fill="#4f46e5" font-size="8" font-weight="800" letter-spacing="1">AUTONOMOUS SRE ENGINE</text>
+
+  <text x="680" y="31" fill="#475569" font-size="11" font-weight="600">Dashboard</text>
+  <text x="760" y="31" fill="#94a3b8" font-size="11" font-weight="500">Docs</text>
+  <text x="810" y="31" fill="#94a3b8" font-size="11" font-weight="500">API Spec</text>
+  <circle cx="875" cy="27" r="4" fill="#10b981"/>
+  <text x="885" y="30" fill="#64748b" font-size="10" font-family="monospace">IST Active</text>
+
+  <!-- SRE Telemetry Stats Bar -->
+  <rect y="52" width="940" height="58" fill="#ffffff" stroke="#f1f5f9" stroke-width="1"/>
+  <g transform="translate(40, 64)">
+    <text x="100" y="14" text-anchor="middle" fill="#94a3b8" font-size="9" font-weight="700">DIAGNOSES RUN</text>
+    <text x="100" y="36" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="900">142</text>
+    <line x1="200" y1="4" x2="200" y2="38" stroke="#f1f5f9" stroke-width="1.5"/>
+
+    <text x="310" y="14" text-anchor="middle" fill="#94a3b8" font-size="9" font-weight="700">AVG MODEL CONFIDENCE</text>
+    <text x="310" y="36" text-anchor="middle" fill="#4f46e5" font-size="18" font-weight="900">96.4%</text>
+    <line x1="420" y1="4" x2="420" y2="38" stroke="#f1f5f9" stroke-width="1.5"/>
+
+    <text x="530" y="14" text-anchor="middle" fill="#94a3b8" font-size="9" font-weight="700">EST. MTTR TIME SAVED</text>
+    <text x="530" y="36" text-anchor="middle" fill="#059669" font-size="18" font-weight="900">3,550 mins</text>
+    <line x1="640" y1="4" x2="640" y2="38" stroke="#f1f5f9" stroke-width="1.5"/>
+
+    <text x="750" y="14" text-anchor="middle" fill="#94a3b8" font-size="9" font-weight="700">INFERENCE LATENCY</text>
+    <text x="750" y="36" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="900">&lt; 35 ms</text>
+  </g>
+
+  <!-- Left Column: Direct Log Parser (Width: 520) -->
+  <g transform="translate(24, 126)" filter="url(#card-shadow)">
+    <rect width="520" height="390" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    
+    <text x="20" y="28" fill="#0f172a" font-size="13" font-weight="800">⚡ Direct CI/CD Log Parser</text>
+    <rect x="180" y="16" width="90" height="18" rx="4" fill="#eef2ff"/>
+    <text x="225" y="28" text-anchor="middle" fill="#4338ca" font-size="9" font-weight="700">Local &amp; Private</text>
+
+    <!-- Simulation Presets Row -->
+    <text x="20" y="56" fill="#94a3b8" font-size="9" font-weight="700">FAST SIMULATION PRESETS:</text>
+    
+    <!-- Chip 1: Selected -->
+    <rect x="20" y="66" width="90" height="42" rx="6" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="28" y="82" font-size="11">📦</text>
+    <text x="44" y="82" fill="#4338ca" font-size="8" font-weight="800">NPM / Pip</text>
+    <text x="28" y="98" fill="#1e1b4b" font-size="9" font-weight="700">Dependency</text>
+
+    <!-- Chip 2 -->
+    <rect x="118" y="66" width="90" height="42" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="126" y="82" font-size="11">⏱️</text>
+    <text x="142" y="82" fill="#e11d48" font-size="8" font-weight="800">Actions</text>
+    <text x="126" y="98" fill="#475569" font-size="9" font-weight="700">Timeout</text>
+
+    <!-- Chip 3 -->
+    <rect x="216" y="66" width="90" height="42" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="224" y="82" font-size="11">💥</text>
+    <text x="240" y="82" fill="#7c3aed" font-size="8" font-weight="800">Jest / Test</text>
+    <text x="224" y="98" fill="#475569" font-size="9" font-weight="700">Assertion</text>
+
+    <!-- Chip 4 -->
+    <rect x="314" y="66" width="90" height="42" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="322" y="82" font-size="11">⚡</text>
+    <text x="338" y="82" fill="#0891b2" font-size="8" font-weight="800">OOM 137</text>
+    <text x="322" y="98" fill="#475569" font-size="9" font-weight="700">Memory</text>
+
+    <!-- Chip 5 -->
+    <rect x="412" y="66" width="90" height="42" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="420" y="82" font-size="11">🔨</text>
+    <text x="436" y="82" fill="#4f46e5" font-size="8" font-weight="800">Compile</text>
+    <text x="420" y="98" fill="#475569" font-size="9" font-weight="700">Syntax</text>
+
+    <!-- Code Editor Box -->
+    <g transform="translate(20, 120)">
+      <rect width="480" height="200" rx="8" fill="#0f172a" stroke="#1e293b"/>
+      <!-- HUD Header -->
+      <rect width="480" height="26" rx="8" fill="#020617"/>
+      <circle cx="16" cy="13" r="3" fill="#10b981"/>
+      <text x="26" y="16" fill="#94a3b8" font-size="9" font-family="monospace">RAW LOG STREAM • 18 lines</text>
+      <rect x="370" y="5" width="100" height="16" rx="3" fill="#450a0a"/>
+      <text x="420" y="16" text-anchor="middle" fill="#fca5a5" font-size="8" font-family="monospace">Error Markers Found</text>
+
+      <!-- Log Text lines -->
+      <text x="16" y="46" fill="#ef4444" font-size="10" font-family="monospace">npm ERR! code ERESOLVE</text>
+      <text x="16" y="64" fill="#fca5a5" font-size="10" font-family="monospace">npm ERR! ERESOLVE unable to resolve dependency tree</text>
+      <text x="16" y="82" fill="#94a3b8" font-size="10" font-family="monospace">npm ERR! While resolving: frontend@0.1.0</text>
+      <text x="16" y="100" fill="#94a3b8" font-size="10" font-family="monospace">npm ERR! Found: react@18.2.0 from react-dom@18.2.0</text>
+      <text x="16" y="118" fill="#fbbf24" font-size="10" font-family="monospace">npm ERR! Could not resolve dependency: peer react@"^17.0.0"</text>
+      <text x="16" y="136" fill="#38bdf8" font-size="10" font-family="monospace">npm ERR! Fix upstream conflict, or retry with --legacy-peer-deps</text>
+    </g>
+
+    <!-- Action Button -->
+    <rect x="20" y="334" width="480" height="40" rx="8" fill="url(#db-header-grad)"/>
+    <text x="260" y="358" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">⚡ DIAGNOSE ROOT CAUSE &amp; GENERATE SOLUTION</text>
+  </g>
+
+  <!-- Right Column: Diagnostics & Remediation (Width: 360) -->
+  <g transform="translate(560, 126)" filter="url(#card-shadow)">
+    <rect width="356" height="390" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+
+    <!-- Category Banner -->
+    <g transform="translate(18, 16)">
+      <rect width="320" height="52" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+      <text x="12" y="24" font-size="14">📦</text>
+      <text x="32" y="22" fill="#78350f" font-size="12" font-weight="800">Dependency Resolution Failure</text>
+      <text x="12" y="42" fill="#92400e" font-size="9">Package registry mismatch or peer dependency conflict.</text>
+      <rect x="250" y="12" width="60" height="18" rx="4" fill="#ffffff"/>
+      <text x="280" y="24" text-anchor="middle" fill="#b45309" font-size="9" font-weight="800">96% CONF</text>
+    </g>
+
+    <!-- Confidence Gauge -->
+    <g transform="translate(18, 76)">
+      <text x="0" y="12" fill="#475569" font-size="9" font-weight="700">CONFIDENCE METER</text>
+      <text x="320" y="12" text-anchor="end" fill="#4f46e5" font-size="11" font-weight="900">96%</text>
+      <rect y="18" width="320" height="8" rx="4" fill="#e2e8f0"/>
+      <rect y="18" width="307" height="8" rx="4" fill="#4f46e5"/>
+    </g>
+
+    <!-- Autonomous Remediation Box -->
+    <g transform="translate(18, 114)">
+      <rect width="320" height="190" rx="10" fill="#0f172a" stroke="#312e81" stroke-width="1.5"/>
+      <circle cx="16" cy="18" r="3" fill="#10b981"/>
+      <text x="26" y="21" fill="#818cf8" font-size="9" font-weight="800">AUTONOMOUS REMEDIATION AGENT</text>
+      <rect x="235" y="10" width="75" height="16" rx="3" fill="#312e81"/>
+      <text x="272" y="21" text-anchor="middle" fill="#c7d2fe" font-size="8">Self-Healing Tier</text>
+
+      <text x="14" y="44" fill="#818cf8" font-size="8" font-weight="700">IDENTIFIED ROOT CAUSE:</text>
+      <text x="14" y="58" fill="#e2e8f0" font-size="9">Conflicting peer dependencies between React 18 &amp; legacy lib.</text>
+
+      <text x="14" y="82" fill="#34d399" font-size="8" font-weight="700">RECOMMENDED SOLUTION:</text>
+      <text x="14" y="96" fill="#cbd5e1" font-size="9">Bypass strict resolution with --legacy-peer-deps flag.</text>
+
+      <!-- Terminal Command Copy Box -->
+      <rect x="12" y="112" width="296" height="34" rx="6" fill="#020617" stroke="#1e293b"/>
+      <text x="22" y="133" fill="#10b981" font-family="monospace" font-size="10">$</text>
+      <text x="36" y="133" fill="#c7d2fe" font-family="monospace" font-size="9">npm install --legacy-peer-deps</text>
+      <rect x="250" y="117" width="50" height="24" rx="4" fill="#4f46e5"/>
+      <text x="275" y="133" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="700">Copy</text>
+
+      <!-- Open PR Button -->
+      <rect x="12" y="154" width="296" height="28" rx="6" fill="#059669"/>
+      <text x="160" y="172" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">🚀 DISPATCH REMEDIATION PULL REQUEST</text>
+    </g>
+
+    <!-- Top Tokens -->
+    <g transform="translate(18, 320)">
+      <text x="0" y="12" fill="#475569" font-size="9" font-weight="700">TF-IDF PATTERN TOKENS:</text>
+      <rect x="0" y="20" width="70" height="18" rx="4" fill="#eef2ff"/>
+      <text x="35" y="32" text-anchor="middle" fill="#4338ca" font-size="9 font-weight="600">#dependency</text>
+      <rect x="76" y="20" width="60" height="18" rx="4" fill="#eef2ff"/>
+      <text x="106" y="32" text-anchor="middle" fill="#4338ca" font-size="9">#eresolve</text>
+      <rect x="142" y="20" width="45" height="18" rx="4" fill="#eef2ff"/>
+      <text x="164" y="32" text-anchor="middle" fill="#4338ca" font-size="9">#peer</text>
+      <rect x="193" y="20" width="45" height="18" rx="4" fill="#eef2ff"/>
+      <text x="215" y="32" text-anchor="middle" fill="#4338ca" font-size="9">#react</text>
+    </g>
+
+    <!-- Audit Timestamp Note -->
+    <text x="178" y="375" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="monospace">Recorded in Audit Trail (IST Timezone)</text>
+  </g>
+</svg>

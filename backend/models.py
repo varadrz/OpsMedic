@@ -13,3 +13,10 @@ class LogRecord(Base):
     confidence = Column(Float)
     session_id = Column(String, nullable=True, index=True)
     timestamp = Column(DateTime, default=datetime.utcnow)
+    
+    # Hybrid AI & Remediation Extensions
+    root_cause = Column(Text, nullable=True)
+    suggested_fix = Column(Text, nullable=True)
+    terminal_command = Column(Text, nullable=True)
+    remediation_status = Column(String, default="PENDING")
+    github_pr_url = Column(String, nullable=True)

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%" style="background:#0f172a;border-radius:12px;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <!-- Defs & Gradients -->
+  <defs>
+    <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="grad-emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="grad-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="grad-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Title & Subtitle -->
+  <text x="450" y="45" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="800" letter-spacing="-0.5">OpsMedic — Two-Tier Hybrid Architecture</text>
+  <text x="450" y="70" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="500">Autonomous CI/CD Failure Analysis, Generative Reasoning &amp; Self-Healing Engine</text>
+
+  <!-- Input Sources -->
+  <g transform="translate(40, 110)" filter="url(#shadow)">
+    <rect width="180" height="310" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect width="180" height="34" rx="10" fill="#334155"/>
+    <text x="90" y="22" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">INPUT INGESTION</text>
+    
+    <!-- Item 1 -->
+    <rect x="15" y="55" width="150" height="70" rx="8" fill="#0f172a" stroke="#475569"/>
+    <text x="90" y="80" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700">Direct Log Parser</text>
+    <text x="90" y="100" text-anchor="middle" fill="#94a3b8" font-size="9">Terminal Dumps / Files</text>
+    <text x="90" y="114" text-anchor="middle" fill="#64748b" font-size="8">5 Simulation Presets</text>
+
+    <!-- Item 2 -->
+    <rect x="15" y="140" width="150" height="70" rx="8" fill="#0f172a" stroke="#475569"/>
+    <text x="90" y="165" text-anchor="middle" fill="#818cf8" font-size="11" font-weight="700">GitHub Actions Webhook</text>
+    <text x="90" y="185" text-anchor="middle" fill="#94a3b8" font-size="9">workflow_run.completed</text>
+    <text x="90" y="199" text-anchor="middle" fill="#64748b" font-size="8">Automated API Fetch</text>
+
+    <!-- Item 3 -->
+    <rect x="15" y="225" width="150" height="65" rx="8" fill="#0f172a" stroke="#475569"/>
+    <text x="90" y="250" text-anchor="middle" fill="#a78bfa" font-size="11" font-weight="700">Remote Repo Scanner</text>
+    <text x="90" y="270" text-anchor="middle" fill="#94a3b8" font-size="9">Octokit / PyGithub</text>
+  </g>
+
+  <!-- Connectors from Input to Tier 1 -->
+  <path d="M 220 265 L 260 265" stroke="#6366f1" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Tier 1: Deterministic Engine -->
+  <g transform="translate(260, 110)" filter="url(#shadow)">
+    <rect width="190" height="310" rx="10" fill="#1e293b" stroke="#4f46e5" stroke-width="2"/>
+    <rect width="190" height="34" rx="10" fill="url(#grad-blue)"/>
+    <text x="95" y="22" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">TIER 1: FAST ML ENGINE</text>
+
+    <text x="95" y="55" text-anchor="middle" fill="#38bdf8" font-size="9" font-weight="600">&lt; 35ms Latency • $0.00 Cost</text>
+
+    <rect x="15" y="70" width="160" height="50" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="95" y="90" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">Log Sanitizer / Parser</text>
+    <text x="95" y="106" text-anchor="middle" fill="#94a3b8" font-size="8">50,000 Lines → 20-Line Anchor</text>
+
+    <rect x="15" y="130" width="160" height="50" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="95" y="150" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">Regex Heuristic Extractor</text>
+    <text x="95" y="166" text-anchor="middle" fill="#94a3b8" font-size="8">Stack traces, Exit code, Signals</text>
+
+    <rect x="15" y="190" width="160" height="50" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="95" y="210" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">TF-IDF Vectorizer</text>
+    <text x="95" y="226" text-anchor="middle" fill="#94a3b8" font-size="8">Vocabulary Matrix Extraction</text>
+
+    <rect x="15" y="250" width="160" height="50" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="95" y="270" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">Random Forest Classifier</text>
+    <text x="95" y="286" text-anchor="middle" fill="#34d399" font-size="8" font-weight="700">5 Categorical Taxonomy Classes</text>
+  </g>
+
+  <!-- Connectors from Tier 1 to Tier 2 -->
+  <path d="M 450 265 L 490 265" stroke="#10b981" stroke-width="2.5"/>
+
+  <!-- Tier 2: Generative Reasoning Engine -->
+  <g transform="translate(490, 110)" filter="url(#shadow)">
+    <rect width="180" height="310" rx="10" fill="#1e293b" stroke="#059669" stroke-width="2"/>
+    <rect width="180" height="34" rx="10" fill="url(#grad-emerald)"/>
+    <text x="90" y="22" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">TIER 2: GEMINI FLASH</text>
+
+    <text x="90" y="55" text-anchor="middle" fill="#34d399" font-size="9" font-weight="600">Deep Reasoning • Free Tier</text>
+
+    <rect x="15" y="70" width="150" height="60" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="90" y="92" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">Zero-Shot Reasoner</text>
+    <text x="90" y="108" text-anchor="middle" fill="#94a3b8" font-size="8">Analyzes compact failure context</text>
+    <text x="90" y="120" text-anchor="middle" fill="#64748b" font-size="8">Zero Hallucination Shield</text>
+
+    <rect x="15" y="140" width="150" height="60" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="90" y="162" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">Root-Cause Synthesis</text>
+    <text x="90" y="178" text-anchor="middle" fill="#94a3b8" font-size="8">2-Sentence plain-English diagnosis</text>
+    <text x="90" y="190" text-anchor="middle" fill="#38bdf8" font-size="8">Developer-Friendly Output</text>
+
+    <rect x="15" y="210" width="150" height="85" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="90" y="232" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">Remediation Generator</text>
+    <text x="90" y="248" text-anchor="middle" fill="#94a3b8" font-size="8">Exact terminal shell commands</text>
+    <text x="90" y="262" text-anchor="middle" fill="#a78bfa" font-size="8">Unified Git Diff (.patch)</text>
+    <text x="90" y="278" text-anchor="middle" fill="#fbbf24" font-size="8">Can Auto-Remediate Flag</text>
+  </g>
+
+  <!-- Connectors from Tier 2 to Output -->
+  <path d="M 670 265 L 710 265" stroke="#f59e0b" stroke-width="2.5"/>
+
+  <!-- Output & Self-Healing Actions -->
+  <g transform="translate(710, 110)" filter="url(#shadow)">
+    <rect width="150" height="310" rx="10" fill="#1e293b" stroke="#d97706" stroke-width="2"/>
+    <rect width="150" height="34" rx="10" fill="url(#grad-amber)"/>
+    <text x="75" y="22" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">SELF-HEALING</text>
+
+    <rect x="12" y="60" width="126" height="70" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="75" y="85" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="700">1-Click PR Dispatch</text>
+    <text x="75" y="105" text-anchor="middle" fill="#94a3b8" font-size="8">Creates Git Branch</text>
+    <text x="75" y="118" text-anchor="middle" fill="#64748b" font-size="8">Auto-applies patch</text>
+
+    <rect x="12" y="145" width="126" height="70" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="75" y="170" text-anchor="middle" fill="#34d399" font-size="10" font-weight="700">Next.js Dashboard</text>
+    <text x="75" y="190" text-anchor="middle" fill="#94a3b8" font-size="8">Visual Confidence Gauge</text>
+    <text x="75" y="203" text-anchor="middle" fill="#64748b" font-size="8">Copyable bash commands</text>
+
+    <rect x="12" y="230" width="126" height="65" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="75" y="255" text-anchor="middle" fill="#a78bfa" font-size="10" font-weight="700">IST Audit Trail</text>
+    <text x="75" y="275" text-anchor="middle" fill="#94a3b8" font-size="8">SQLite / PostgreSQL</text>
+  </g>
+
+  <!-- Bottom Architecture Stats -->
+  <g transform="translate(40, 435)">
+    <rect width="820" height="32" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="120" y="20" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">⚡ Tier 1 Latency: &lt; 35ms</text>
+    <text x="320" y="20" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">🤖 Tier 2 Reasoner: Gemini Flash</text>
+    <text x="520" y="20" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">🛡️ Zero API Leaks (.gitignore)</text>
+    <text x="720" y="20" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">💸 100% Free-Tier Compliant</text>
+  </g>
+</svg>
