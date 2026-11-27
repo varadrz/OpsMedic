@@ -49,7 +49,7 @@ Modern continuous integration and deployment (CI/CD) pipelines generate massive 
 ![OpsMedic Architecture](docs/images/architecture-diagram.svg)
 
 ### 4. Interactive SRE Dashboard & Direct Log Parser
-![OpsMedic Dashboard Preview](docs/images/dashboard-preview.svg)
+<img width="940" height="540" alt="OpsMedic Dashboard Preview" src="https://github.com/user-attachments/assets/f3e48215-8585-4989-9394-3d0815dab58e" />
 
 ---
 
