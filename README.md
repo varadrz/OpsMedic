@@ -19,7 +19,8 @@ OpsMedic is a production-grade DevOps observability and self-healing engine desi
 ![OpsMedic Architecture](docs/images/architecture-diagram.svg)
 
 ### 2. Interactive SRE Dashboard & Direct Log Parser
-![OpsMedic Dashboard Preview](docs/images/dashboard-preview.svg)
+<img width="940" height="540" alt="svgviewer-png-output" src="https://github.com/user-attachments/assets/f3e48215-8585-4989-9394-3d0815dab58e" />
+
 
 ---
 
