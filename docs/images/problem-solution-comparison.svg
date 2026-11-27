@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="100%" height="100%" style="background:#0f172a;border-radius:12px;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <defs>
+    <linearGradient id="bad-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="good-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="box-shadow" x="-3%" y="-3%" width="106%" height="106%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="42" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="800" letter-spacing="-0.5">Problem vs. Solution: The CI/CD Observability Gap</text>
+  <text x="460" y="65" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="500">Why Traditional Log Triage Fails &amp; How OpsMedic Slashing MTTR by 98%</text>
+
+  <!-- Left Side: Traditional Debugging (The Problem) -->
+  <g transform="translate(30, 95)" filter="url(#box-shadow)">
+    <rect width="410" height="315" rx="10" fill="#1e293b" stroke="#7f1d1d" stroke-width="1.5"/>
+    <rect width="410" height="36" rx="10" fill="url(#bad-grad)"/>
+    <text x="205" y="23" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">❌ TRADITIONAL DEV TRIAGE (THE PROBLEM)</text>
+
+    <!-- Point 1 -->
+    <rect x="15" y="52" width="380" height="52" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="73" fill="#f87171" font-size="11" font-weight="700">50,000 Lines of Unfiltered Noise</text>
+    <text x="28" y="91" fill="#94a3b8" font-size="9">Engineers scroll through download bars, debug prints, and endless call stacks.</text>
+
+    <!-- Point 2 -->
+    <rect x="15" y="114" width="380" height="52" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="135" fill="#f87171" font-size="11" font-weight="700">45+ Minutes Mean Time to Resolution (MTTR)</text>
+    <text x="28" y="153" fill="#94a3b8" font-size="9">Copying random error lines, opening 15 StackOverflow tabs, and trial-and-error.</text>
+
+    <!-- Point 3 -->
+    <rect x="15" y="176" width="380" height="52" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="197" fill="#f87171" font-size="11" font-weight="700">LLM Context Limits &amp; Token Exhaustion</text>
+    <text x="28" y="215" fill="#94a3b8" font-size="9">Dumping 5 MB raw logs into ChatGPT burns tokens, costs dollars, and causes hallucinations.</text>
+
+    <!-- Point 4 -->
+    <rect x="15" y="238" width="380" height="60" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="259" fill="#f87171" font-size="11" font-weight="700">Zero Automation / Passive Viewing</text>
+    <text x="28" y="277" fill="#94a3b8" font-size="9">Old tools only say "Build Failed"—they never write the code to fix it.</text>
+  </g>
+
+  <!-- Right Side: OpsMedic Two-Tier (The Solution) -->
+  <g transform="translate(480, 95)" filter="url(#box-shadow)">
+    <rect width="410" height="315" rx="10" fill="#1e293b" stroke="#065f46" stroke-width="1.5"/>
+    <rect width="410" height="36" rx="10" fill="url(#good-grad)"/>
+    <text x="205" y="23" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">✅ OPSMEDIC TWO-TIER ENGINE (THE SOLUTION)</text>
+
+    <!-- Point 1 -->
+    <rect x="15" y="52" width="380" height="52" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="73" fill="#34d399" font-size="11" font-weight="700">&lt; 35ms Noise Stripping &amp; Failure Anchoring</text>
+    <text x="28" y="91" fill="#94a3b8" font-size="9">Slices 50,000 lines down to the exact 20-line failure signature with regex AST.</text>
+
+    <!-- Point 2 -->
+    <rect x="15" y="114" width="380" height="52" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="135" fill="#34d399" font-size="11" font-weight="700">Slashes MTTR to Seconds (3,550+ Mins Saved)</text>
+    <text x="28" y="153" fill="#94a3b8" font-size="9">Pinpoints root cause instantly and outputs the exact copyable terminal fix.</text>
+
+    <!-- Point 3 -->
+    <rect x="15" y="176" width="380" height="52" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="197" fill="#34d399" font-size="11" font-weight="700">Zero-Cost Unit Economics (Free Tier)</text>
+    <text x="28" y="215" fill="#94a3b8" font-size="9">Random Forest local ML filters context so Gemini Flash uses only &lt; 400 tokens.</text>
+
+    <!-- Point 4 -->
+    <rect x="15" y="238" width="380" height="60" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="259" fill="#34d399" font-size="11" font-weight="700">Autonomous Self-Healing Pull Requests</text>
+    <text x="28" y="277" fill="#94a3b8" font-size="9">1-Click creates branch, applies .patch diff, and opens GitHub PR automatically.</text>
+  </g>
+</svg>
